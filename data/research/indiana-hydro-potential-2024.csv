@@ -1,0 +1,3 @@
+facility,estimated_capacity_mw,estimated_annual_generation_mwh,average_head_ft,average_flow_cfs,source_table,source_url,verification_status
+John T. Myers Locks and Dam,115,731882,16,158807,"2024 Indiana Renewable Energy Resources Study Table 7-8",https://www.in.gov/nirpc/files/2024-Indiana-Renewable-Energy-Resources-Study.pdf,PRIMARY-VERIFIED-SCREENING-ESTIMATE
+Newburgh Locks and Dam,97,371585,14,137799,"2024 Indiana Renewable Energy Resources Study Table 7-8",https://www.in.gov/nirpc/files/2024-Indiana-Renewable-Energy-Resources-Study.pdf,PRIMARY-VERIFIED-SCREENING-ESTIMATE
