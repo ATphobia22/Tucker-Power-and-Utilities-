@@ -14,7 +14,7 @@ Indiana Code § 8-1.5-2-7 provides that a certificate of public convenience and 
 ### IURC jurisdiction and withdrawal
 IC 8-1.5-3-9 and 8-1.5-3-9.1 govern municipal utility withdrawal and related alternatives. Withdrawal involves statutory local-government and public-vote procedures depending on the municipality and circumstance. Withdrawal from IURC rate jurisdiction does not mean “unregulated”: local governance, statutory duties, safety requirements, federal law, wholesale rules, environmental permits, consumer protections, and other applicable oversight remain.
 
-OUCC's municipal utility guidance and the current IURC annual report should be checked for the exact municipal status and jurisdiction. The 2026 IURC Annual Report lists Anderson and Frankfort as the only municipal electric utilities still under IURC jurisdiction in that report's snapshot; status can change and must be checked again at filing time. Mount Vernon should not be assumed to have an existing municipal electric utility or to be legally authorized to serve outside its boundaries.
+OUCC's municipal utility guidance and the current IURC annual report should be checked for the exact municipal status and jurisdiction. The 2026 IURC Annual Report snapshot lists Anderson and Frankfort as municipal electric utilities still under IURC jurisdiction; however, the OUCC municipal overview page currently displays 4 municipal electric utilities under IURC jurisdiction and 72 withdrawn. These counts conflict and must be reconciled against the named utility list and effective dates before relying on them. Mount Vernon should not be assumed to have an existing municipal electric utility or to be legally authorized to serve outside its boundaries.
 
 ### Interconnection and DER
 - 170 IAC 4-4.3 is the Indiana interconnection rule for covered utilities and resources; revised rule effective 2026-02-15.
@@ -68,8 +68,8 @@ The following are independent workstreams and may apply even when a local utilit
 
 - [Indiana Code, Title 8 (2026)](https://iga.in.gov/ic/2026/Title_8/Article_1/Chapter_2.pdf)
 - [Indiana Code § 8-1.5-2-7](https://law.justia.com/codes/indiana/title-8/article-1-5/chapter-2/section-8-1-5-2-7/)
-- [Indiana OUCC — Municipal utilities](https://www.in.gov/oucc/regulated-industries/municipal-utilities/)
-- [Indiana OUCC — Municipal utility withdrawal from IURC jurisdiction](https://www.in.gov/oucc/regulated-industries/municipal-utilities/municipal-utility-withdrawal-from-iurc-jurisdiction/)
+- [Indiana OUCC — Municipal utilities regulatory overview](https://secure.in.gov/oucc/watersewer/tips-and-publications/municipal-utilities-a-brief-regulatory-overview)
+- [Indiana OUCC — Utility withdrawal from IURC jurisdiction](https://www.in.gov/oucc/about-your-rates/utility-withdrawal-from-iurc-jurisdiction/)
 - [Illinois 65 ILCS 5/11-117-1](https://www.ilga.gov/documents/legislation/ilcs/documents/006500050K11-117-1.htm)
 - [Illinois 65 ILCS 5/11-123-2](https://www.ilga.gov/ftp/ILCS/Ch%200065/Act%200005/006500050K11-123-2.html)
 - [Kentucky KRS 96.520](https://apps.legislature.ky.gov/law/Statutes/statute.aspx?id=43755)
