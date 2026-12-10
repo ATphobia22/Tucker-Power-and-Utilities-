@@ -35,7 +35,9 @@ class JohnTMyersScreeningTests(unittest.TestCase):
         result = screen(source)
         checks = result["technology_scale_checks"]
         self.assertEqual(checks["vlht_units_to_process_all_reported_average_flow_at_published_maximum_flow"], 150)
-        self.assertEqual(checks["modular_bulb_units_to_process_all_reported_average_flow_at_published_prototype_flow_range"]["at_1200_cfs_per_unit"], 133)
+        designs = {item["id"]: item for item in result["historical_designs"]}
+        self.assertEqual(designs["ferc-2016-licensed-design"]["unit_count"], 3)
+        self.assertEqual(designs["ferc-2016-licensed-design"]["turbine_type"], "Kaplan")
         self.assertEqual(checks["archimedes_screw_units_at_355_kw_each_for_66_6_mw"], 188)
 
     def test_invalid_efficiency_rejected(self):
