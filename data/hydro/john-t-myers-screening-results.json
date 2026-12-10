@@ -1,0 +1,56 @@
+{
+  "model": "john_t_myers_turbine_screening",
+  "model_version": "1.0.0",
+  "model_status": "preliminary_screening_only_not_a_feasibility_study",
+  "input_evidence_class": "mixed_source_facts_and_explicit_assumptions",
+  "site_conversions": {
+    "average_head_m": 4.8768,
+    "nominal_pool_difference_m": 5.4864,
+    "average_flow_m3_s": 4496.913456735744,
+    "average_head_theoretical_power_mw_at_assumed_efficiency": 182.8054234765906,
+    "nominal_pool_difference_theoretical_power_mw_at_assumed_efficiency": 205.65610141116446,
+    "screening_efficiency_assumption": 0.85,
+    "critical_limitation": "These theoretical values apply the reported average flow to the entire reported head. They are not plant ratings or feasible generation; usable turbine flow, bypasses, navigation, head losses, flood operations, environmental flows, outages, and hydraulic losses are not modeled."
+  },
+  "historical_designs": [
+    {
+      "id": "ferc-2016-licensed-design",
+      "nameplate_mw": 66.6,
+      "annual_generation_mwh": 224000.0,
+      "implied_capacity_factor": 0.3839455894250415,
+      "evidence_class": "historical_licensed_project_design_and_application_estimate",
+      "interpretation": "Three 22.2 MW Kaplan turbine-generator units were proposed in the Uniontown Hydroelectric Project application; this is not proof of construction or current license validity.",
+      "unit_count": 3,
+      "turbine_type": "Kaplan"
+    },
+    {
+      "id": "usace-2013-resource-assessment",
+      "nameplate_mw": 115.0,
+      "annual_generation_mwh": 731882.0,
+      "implied_capacity_factor": 0.7265058566607108,
+      "evidence_class": "resource_assessment_potential_not_installed_capacity",
+      "interpretation": "USACE/DOE resource assessment potential; not the FERC licensed design rating and not a current project commitment.",
+      "unit_count": null,
+      "turbine_type": null
+    }
+  ],
+  "technology_scale_checks": {
+    "vlht_units_to_process_all_reported_average_flow_at_published_maximum_flow": 150,
+    "archimedes_screw_units_at_355_kw_each_for_66_6_mw": 188,
+    "archimedes_screw_units_at_355_kw_each_for_115_mw": 324,
+    "scale_check_limitation": "Unit counts are arithmetic comparisons against published technology reference limits, not a proposed plant layout, procurement specification, or proof that the units can operate together at this site."
+  },
+  "source_ids": [
+    "IN-RENEWABLE-2024-TABLE-7-8",
+    "USACE-JTM-PROJECT-PAGE-2024",
+    "USACE-HDC-NPD-2013",
+    "FERC-P12958-002-2012-APPLICATION",
+    "FERC-P12958-002-2016-LICENSE",
+    "FERC-P12958-002-2026-PROBABLE-TERMINATION-NOTICE",
+    "FERC-P15414-000-2026-DISMISSAL",
+    "VLHT-QUARANTA-2022",
+    "BOYS-ET-AL-2018-FISH-SENSOR",
+    "GE-BULB-TURBINE-REFERENCE",
+    "KPORDE-WARNICK-LOW-HEAD-TURBINES-1982"
+  ]
+}
