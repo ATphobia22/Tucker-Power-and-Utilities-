@@ -126,6 +126,12 @@ The frontend package also defines `npm run typecheck` and `npm run build`. Consu
 | [docs](docs/) | Engineering and project documentation |
 | [tests](tests/) and [scripts](scripts/) | Tests and development utilities |
 
+## Utility research and source materials
+
+The December 2026 utility evidence baseline is indexed in [docs/research](docs/research/README.md). It includes the [Indiana 47620 utility baseline](docs/research/INDIANA-47620-UTILITY-BASELINE-2026-12.md), [Tri-State legal/regulatory matrix](docs/research/TRI-STATE-UTILITY-LEGAL-REGULATORY-MATRIX.md), [DSO/ADMS/DERMS reference architecture](docs/architecture/TUCKER-POWER-DSO-REFERENCE-ARCHITECTURE.md), and [research literature/source register](docs/research/RESEARCH-SOURCES-AND-LITERATURE.md). Machine-readable bill, reliability, and Ohio River hydro screening datasets are in [data/research](data/research/README.md), with a [validation script](scripts/validate_research_datasets.py) and [unit tests](tests/test_research_datasets.py).
+
+Four user-supplied source documents are preserved as searchable extracted text or clearly labeled OCR in [docs/source-materials](docs/source-materials/README.md). Original PDF hashes are recorded there. The original binary PDFs are not yet stored in GitHub; see the source-material README for the archival limitation and proposed Git LFS/release-asset workflow.
+
 ## Hydro evidence package (research preview)
 
 The [site registry](data/hydro/sites.csv), [source register](data/hydro/source_register.csv), [manufacturer-claim register](data/hydro/manufacturer_claims.csv), [illustrative hourly inputs](data/hydro/illustrative_intervals.csv), [reproducible generation model](scripts/hydro_generation.py), [tests](tests/test_hydro_generation.py), and [screening protocol](docs/hydro-screening.md) provide a first-pass comparison framework. **All supplied hourly records are invented test scenarios, not site measurements or predictions.** Their uncertainty ranges are deterministic sensitivity bounds, not statistical confidence intervals. No observed energy yield or LCOE has been established.
