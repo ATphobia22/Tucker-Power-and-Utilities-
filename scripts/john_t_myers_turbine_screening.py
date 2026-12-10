@@ -80,16 +80,14 @@ def screen(document: dict[str, Any]) -> dict[str, Any]:
             "implied_capacity_factor": capacity_factor(annual, capacity),
             "evidence_class": item["evidence_class"],
             "interpretation": item["interpretation"],
+            "unit_count": item.get("unit_count"),
+            "turbine_type": item.get("turbine_type"),
         })
 
     limits = document["technology_reference_limits"]
     vlht_flow = finite_positive(limits["vlht_max_flow_m3_s"], "vlht_max_flow_m3_s")
-    bulb_low = finite_positive(limits["modular_bulb_flow_low_cfs"], "modular_bulb_flow_low_cfs")
-    bulb_high = finite_positive(limits["modular_bulb_flow_high_cfs"], "modular_bulb_flow_high_cfs")
     screw_kw = finite_positive(limits["archimedes_screw_max_unit_kw"], "archimedes_screw_max_unit_kw")
     vlht_units = math.ceil(flow_m3_s / vlht_flow)
-    bulb_units_min = math.ceil(flow_cfs / bulb_high)
-    bulb_units_max = math.ceil(flow_cfs / bulb_low)
 
     return {
         "model": "john_t_myers_turbine_screening",
@@ -108,10 +106,6 @@ def screen(document: dict[str, Any]) -> dict[str, Any]:
         "historical_designs": designs,
         "technology_scale_checks": {
             "vlht_units_to_process_all_reported_average_flow_at_published_maximum_flow": vlht_units,
-            "modular_bulb_units_to_process_all_reported_average_flow_at_published_prototype_flow_range": {
-                "at_1200_cfs_per_unit": bulb_units_min,
-                "at_1100_cfs_per_unit": bulb_units_max
-            },
             "archimedes_screw_units_at_355_kw_each_for_66_6_mw": math.ceil(66600.0 / screw_kw),
             "archimedes_screw_units_at_355_kw_each_for_115_mw": math.ceil(115000.0 / screw_kw),
             "scale_check_limitation": "Unit counts are arithmetic comparisons against published technology reference limits, not a proposed plant layout, procurement specification, or proof that the units can operate together at this site."
