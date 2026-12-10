@@ -18,6 +18,8 @@
       "id": "ferc-2016-licensed-design",
       "nameplate_mw": 66.6,
       "annual_generation_mwh": 224000.0,
+      "unit_count": 3,
+      "turbine_type": "Kaplan",
       "evidence_class": "historical_licensed_project_design_and_application_estimate",
       "interpretation": "Three 22.2 MW Kaplan turbine-generator units were proposed in the Uniontown Hydroelectric Project application; this is not proof of construction or current license validity."
     },
@@ -31,8 +33,6 @@
   ],
   "technology_reference_limits": {
     "vlht_max_flow_m3_s": 30.0,
-    "modular_bulb_flow_low_cfs": 1100.0,
-    "modular_bulb_flow_high_cfs": 1200.0,
     "archimedes_screw_max_unit_kw": 355.0
   },
   "source_ids": [
@@ -44,6 +44,8 @@
     "FERC-P12958-002-2026-PROBABLE-TERMINATION-NOTICE",
     "FERC-P15414-000-2026-DISMISSAL",
     "VLHT-QUARANTA-2022",
-    "BOYS-ET-AL-2018-FISH-SENSOR"
+    "BOYS-ET-AL-2018-FISH-SENSOR",
+    "GE-BULB-TURBINE-REFERENCE",
+    "KPORDE-WARNICK-LOW-HEAD-TURBINES-1982"
   ]
 }
