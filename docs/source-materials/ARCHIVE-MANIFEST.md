@@ -9,7 +9,7 @@
 - Uncompressed size: 22,911,036 bytes
 - SHA-256: `f58c60b290ebd25468d677be6773fbdbb0aea4ca88239120cc3e2410844edb06`
 - ZIP integrity: verified with `unzip -t`; all four entries passed.
-- Local verified artifact: `/mnt/data/tucker-power-archive-test/source-documents.zip`
+- Local verified artifact: retained in the current working session; this path is not a GitHub-hosted download URL.
 
 ## Original PDF inventory
 
