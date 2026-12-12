@@ -72,7 +72,7 @@
     "@webgpu/types": "^0.1.71",
     "electron": "^39.8.10",
     "electron-builder": "^26.0.0",
-    "glob": "^13.0.6",
+    "glob": "^14.0.6",
     "jest": "^30.4.2",
     "jest-environment-jsdom": "^30.4.1",
     "ts-jest": "^29.4.12"
